@@ -11,7 +11,7 @@ import java.util.Map;
 
 public class Main {
 
-    private static final String ADDRESS = "http://localhost:8080";
+    private static final String ADDRESS = "http://localhost:9090";
     private static final List<String> ROUTES = List.of("/api/v1/fibonacci", "/api/v2/fibonacci");
     private static final int REQUESTS = 6;
     private static final int TERMS = 10;
